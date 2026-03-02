@@ -69,7 +69,7 @@ const SplitBill = ({ selectedFriend, onUpdateFriend }: SplitBillProps) => {
         <input
           type="number"
           name="yourExpense"
-          id="bill"
+          id="yourExpense"
           value={yourExpense}
           onChange={handleChangeYourExpense}
         />
